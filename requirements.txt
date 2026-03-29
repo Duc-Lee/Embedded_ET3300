@@ -1,0 +1,13 @@
+# AI Training & Export
+torch>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.2.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+onnx>=1.14.0
+
+# Real-time Dashboard & Communication
+pyserial>=3.5
+pandas>=2.0.0
+pyqtgraph>=0.13.0
+PyQt6>=6.4.0

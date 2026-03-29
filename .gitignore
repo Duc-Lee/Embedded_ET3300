@@ -1,0 +1,23 @@
+# -- Build Artifacts (Embedded) --
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.d
+*.lst
+
+# -- Python Cache --
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# -- IDE & Temp --
+.vscode/
+.gemini/
+.DS_Store
+*.swp
+/tmp/
+model/export/*.pth
+model/export/*.onnx
